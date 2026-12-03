@@ -10,7 +10,7 @@
 
 <p align="center">
   <img alt="Google Chrome" src="https://img.shields.io/badge/Google%20Chrome-extension-4285F4?logo=googlechrome&logoColor=white">
-  <img alt="Microsoft Edge" src="https://img.shields.io/badge/Microsoft%20Edge-extension-0078D7?logo=microsoftedge&logoColor=white">
+  <img alt="Microsoft Edge" src="https://img.shields.io/badge/Microsoft%20Edge-extension-0078D7?logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU%2BTWljcm9zb2Z0IEVkZ2U8L3RpdGxlPjxwYXRoIGQ9Ik0yMS44NiAxNy44NnEuMTQgMCAuMjUuMTIuMS4xMy4xLjI1dC0uMTEuMzNsLS4zMi40Ni0uNDMuNTMtLjQ0LjVxLS4yMS4yNS0uMzguNDJsLS4yMi4yM3EtLjU4LjUzLTEuMzQgMS4wNC0uNzYuNTEtMS42LjkxLS44Ni40LTEuNzQuNjR0LTEuNjcuMjRxLS45IDAtMS42OS0uMjgtLjgtLjI4LTEuNDgtLjc4LS42OC0uNS0xLjIyLTEuMTctLjUzLS42Ni0uOTItMS40NC0uMzgtLjc3LS41OC0xLjYtLjItLjgzLS4yLTEuNjcgMC0xIC4zMi0xLjk2LjMzLS45Ny44Ny0xLjguMTQuOTUuNTUgMS43Ny40MS44MiAxLjAyIDEuNS42LjY4IDEuMzggMS4yMS43OC41NCAxLjY0LjkuODYuMzYgMS43Ny41Ni45Mi4yIDEuOC4yIDEuMTIgMCAyLjE4LS4yNCAxLjA2LS4yMyAyLjA2LS43MmwuMi0uMS4yLS4wNXptLTE1LjUtMS4yN3EwIDEuMS4yNyAyLjE1LjI3IDEuMDYuNzggMi4wMy41MS45NiAxLjI0IDEuNzcuNzQuODIgMS42NiAxLjQtMS40Ny0uMi0yLjgtLjc0LTEuMzMtLjU1LTIuNDgtMS4zNy0xLjE1LS44My0yLjA4LTEuOS0uOTItMS4wNy0xLjU4LTIuMzNULjM2IDE0Ljk0UTAgMTMuNTQgMCAxMi4wNnEwLS44MS4zMi0xLjQ5LjMxLS42OC44My0xLjIzLjUzLS41NSAxLjItLjk2LjY2LS40IDEuMzUtLjY2Ljc0LS4yNyAxLjUtLjM5Ljc4LS4xMiAxLjU1LS4xMi43IDAgMS40Mi4xLjcyLjEyIDEuNC4zNS42OC4yMyAxLjMyLjU3LjYzLjM1IDEuMTYuODMtLjM1IDAtLjcuMDctLjMzLjA3LS42NS4yM3YtLjAycS0uNjMuMjgtMS4yLjc0LS41Ny40Ni0xLjA1IDEuMDQtLjQ4LjU4LS44NyAxLjI2LS4zOC42Ny0uNjUgMS4zOS0uMjcuNzEtLjQyIDEuNDQtLjE1LjcyLS4xNSAxLjM4ek0xMS45Ni4wNnExLjcgMCAzLjMzLjM5IDEuNjMuMzggMy4wNyAxLjE1IDEuNDMuNzcgMi42MiAxLjkzIDEuMTggMS4xNiAxLjk4IDIuNy40OS45NC43NiAxLjk2LjI4IDEgLjI4IDIuMDggMCAuODktLjIzIDEuNy0uMjQuOC0uNjkgMS40OC0uNDUuNjgtMS4xIDEuMjItLjY0LjUzLTEuNDUuODgtLjU0LjI0LTEuMTEuMzYtLjU4LjEzLTEuMTYuMTMtLjQyIDAtLjk3LS4wMy0uNTQtLjAzLTEuMS0uMTItLjU1LS4xLTEuMDUtLjI4LS41LS4xOS0uODQtLjUtLjEyLS4wOS0uMjMtLjI0LS4xLS4xNi0uMS0uMzMgMC0uMTUuMTYtLjM1LjE2LS4yLjM1LS41LjItLjI4LjM2LS42OC4xNi0uNC4xNi0uOTUgMC0xLjA2LS40LTEuOTYtLjQtLjkxLTEuMDYtMS42NC0uNjYtLjc0LTEuNTItMS4yOC0uODYtLjU1LTEuNzktLjg5LS44NC0uMy0xLjcyLS40NC0uODctLjE0LTEuNzYtLjE0LTEuNTUgMC0zLjA2LjQ1VC45NCA3LjU1cS43MS0xLjc0IDEuODEtMy4xMyAxLjEtMS4zOCAyLjUyLTIuMzVRNi42OCAxLjEgOC4zNy41OHExLjctLjUyIDMuNTgtLjUyWiIvPjwvc3ZnPg%3D%3D">
   <img alt="Mozilla Firefox" src="https://img.shields.io/badge/Mozilla%20Firefox-add--on-FF7139?logo=firefoxbrowser&logoColor=white">
   <img alt="License MIT" src="https://img.shields.io/badge/license-MIT-yellow">
 </p>
@@ -24,7 +24,7 @@
 | Browser | Type | Folder |
 | --- | --- | --- |
 | <img src="https://cdn.jsdelivr.net/npm/simple-icons@13/icons/googlechrome.svg" width="16" height="16" alt=""> **Google Chrome** | Extension (Manifest V3, side panel) | `chrome/` |
-| <img src="https://cdn.jsdelivr.net/npm/simple-icons@13/icons/microsoftedge.svg" width="16" height="16" alt=""> **Microsoft Edge** | Extension (Manifest V3, side panel) | `edge/` |
+| <img src="https://cdn.jsdelivr.net/npm/simple-icons@12/icons/microsoftedge.svg" width="16" height="16" alt=""> **Microsoft Edge** | Extension (Manifest V3, side panel) | `edge/` |
 | <img src="https://cdn.jsdelivr.net/npm/simple-icons@13/icons/firefoxbrowser.svg" width="16" height="16" alt=""> **Mozilla Firefox** | Add-on (Manifest V3, sidebar), Firefox 140+ | `firefox/` |
 
 It reads the page you are on and lets you chat about it with an AI. Bring your own API key (BYOK): your key stays in your browser and requests go straight to the provider you choose. There is no server in between.
@@ -299,7 +299,7 @@ MIT. Free to use, modify and share.
 | Navegador | Tipo | Pasta |
 | --- | --- | --- |
 | <img src="https://cdn.jsdelivr.net/npm/simple-icons@13/icons/googlechrome.svg" width="16" height="16" alt=""> **Google Chrome** | Extensão (Manifest V3, painel lateral) | `chrome/` |
-| <img src="https://cdn.jsdelivr.net/npm/simple-icons@13/icons/microsoftedge.svg" width="16" height="16" alt=""> **Microsoft Edge** | Extensão (Manifest V3, painel lateral) | `edge/` |
+| <img src="https://cdn.jsdelivr.net/npm/simple-icons@12/icons/microsoftedge.svg" width="16" height="16" alt=""> **Microsoft Edge** | Extensão (Manifest V3, painel lateral) | `edge/` |
 | <img src="https://cdn.jsdelivr.net/npm/simple-icons@13/icons/firefoxbrowser.svg" width="16" height="16" alt=""> **Mozilla Firefox** | Complemento (Manifest V3, barra lateral), Firefox 140+ | `firefox/` |
 
 Uma extensão de navegador gratuita e open source que lê a página em que você está e deixa você conversar sobre ela com uma IA. Você usa sua própria chave de API (BYOK): a chave fica só no seu navegador e as requisições vão direto para o provedor que você escolher. Não existe servidor no meio.
