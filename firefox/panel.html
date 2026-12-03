@@ -1,0 +1,194 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Navigator</title>
+  <link rel="stylesheet" href="panel.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="page-chip" id="pageChip" title="">
+      <img id="pageIcon" alt="" src="icons/icon-32.png">
+      <span id="pageTitle">AI Navigator</span>
+    </div>
+    <div class="tools">
+      <button class="icon-btn" id="btnStealth" data-i18n-title="stealth">
+        <svg viewBox="0 0 24 24"><path d="M2.5 11.5h19M6 11.5 7.6 5h8.8L18 11.5"/><circle cx="8" cy="16.5" r="2.6"/><circle cx="16" cy="16.5" r="2.6"/><path d="M10.6 16.2c.9-.5 1.9-.5 2.8 0"/></svg>
+      </button>
+      <button class="icon-btn" id="btnFont" data-i18n-title="fontSize">
+        <svg viewBox="0 0 24 24"><path d="M3 19 8 5h2l5 14M5 14h8M15 19l3.5-9h1L23 19M16.3 16h5.4"/></svg>
+      </button>
+      <button class="icon-btn" id="btnSettings" data-i18n-title="settings">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>
+      </button>
+      <button class="icon-btn boxed" id="btnHistory" data-i18n-title="history">
+        <svg viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5M12 7v5l3 2"/></svg>
+      </button>
+      <button class="icon-btn boxed" id="btnNew" data-i18n-title="newChat">
+        <svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Chat view -->
+  <main id="viewChat" class="view">
+    <div id="messages" class="messages"></div>
+    <div id="welcome" class="welcome">
+      <img src="icons/icon-128.png" alt="" class="logo">
+      <p data-i18n="hello"></p>
+      <div id="noKey" class="notice" hidden>
+        <span data-i18n="noKey"></span>
+        <button class="link" id="btnOpenSettings" data-i18n="openSettings"></button>
+      </div>
+      <div class="quick">
+        <button data-quick="summarize"><span>📝</span><span data-i18n="summarize"></span></button>
+        <button data-quick="extract"><span>📋</span><span data-i18n="extractForms"></span></button>
+        <button data-quick="fill"><span>✍️</span><span data-i18n="fillForm"></span></button>
+        <button data-quick="screen"><span>🖼️</span><span data-i18n="explainScreen"></span></button>
+      </div>
+    </div>
+  </main>
+
+  <!-- History view -->
+  <section id="viewHistory" class="view sheet" hidden>
+    <div class="sheet-head">
+      <button class="link" data-back data-i18n="back"></button>
+      <h2 data-i18n="history"></h2>
+      <button class="link danger" id="btnClearHistory" data-i18n="clearAll"></button>
+    </div>
+    <ul id="historyList" class="history"></ul>
+  </section>
+
+  <!-- Settings view -->
+  <section id="viewSettings" class="view sheet" hidden>
+    <div class="sheet-head">
+      <button class="link" data-back data-i18n="back"></button>
+      <h2 data-i18n="settings"></h2>
+      <span></span>
+    </div>
+    <p class="hint" data-i18n="keysLocal"></p>
+    <div id="providerCards"></div>
+    <label class="field">
+      <span data-i18n="profile"></span>
+      <textarea id="profile" rows="4"></textarea>
+      <small class="hint" data-i18n="profileHint"></small>
+    </label>
+    <label class="field">
+      <span data-i18n="systemPrompt"></span>
+      <textarea id="systemPrompt" rows="3"></textarea>
+    </label>
+    <label class="field">
+      <span data-i18n="displayMode"></span>
+      <select id="mode">
+        <option value="side" data-i18n="modeSide"></option>
+        <option value="popup" data-i18n="modePopup"></option>
+      </select>
+      <small class="hint" data-i18n="modeHint"></small>
+    </label>
+    <label class="field">
+      <span data-i18n="shotMode"></span>
+      <select id="shotMode">
+        <option value="visible" data-i18n="shotVisible"></option>
+        <option value="full" data-i18n="shotFull"></option>
+      </select>
+    </label>
+    <div class="row2">
+      <label class="field">
+        <span data-i18n="maxChars"></span>
+        <input id="maxChars" type="number" min="2000" step="1000">
+      </label>
+      <label class="field">
+        <span data-i18n="language"></span>
+        <select id="language">
+          <option value="auto">Auto</option>
+          <option value="en">English</option>
+          <option value="pt">Português (Brasil)</option>
+          <option value="es">Español</option>
+          <option value="fr">Français</option>
+        </select>
+      </label>
+    </div>
+    <div class="save-row">
+      <span id="saveStatus" class="hint"></span>
+      <button class="primary" id="btnSave" data-i18n="save"></button>
+    </div>
+  </section>
+
+  <footer class="composer" id="composer">
+    <div class="ctx">
+      <button class="chip on" id="ctxPage" data-ctx="page">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>
+        <span data-i18n="page"></span>
+      </button>
+      <button class="chip" id="ctxForms" data-ctx="forms">
+        <svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>
+        <span data-i18n="forms"></span>
+      </button>
+      <button class="chip" id="ctxHtml" data-ctx="html">
+        <svg viewBox="0 0 24 24"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg>
+        <span>HTML</span>
+      </button>
+      <button class="chip" id="ctxAct" data-ctx="act">
+        <svg viewBox="0 0 24 24"><path d="m5 3 14 7-6 2-2 6z"/></svg>
+        <span data-i18n="actions"></span>
+      </button>
+      <button class="chip" id="ctxShot" data-ctx="shot">
+        <svg viewBox="0 0 24 24"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg>
+        <span data-i18n="screenshot"></span>
+      </button>
+    </div>
+    <div class="box">
+      <textarea id="input" rows="2" data-i18n-ph="placeholder"></textarea>
+      <div class="box-bar">
+        <label class="model-pick" title="Model">
+          <img src="icons/icon-32.png" alt="">
+          <select id="modelSelect"></select>
+        </label>
+        <button class="send" id="btnSend" data-i18n-title="send">
+          <svg class="i-send" viewBox="0 0 24 24"><path d="M4 12 20 4l-4 16-4-7z" fill="currentColor"/></svg>
+          <svg class="i-stop" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2" fill="currentColor"/></svg>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <template id="tplProvider">
+    <details class="card">
+      <summary>
+        <input type="radio" name="active">
+        <span class="picon"></span>
+        <span class="pname"></span>
+        <span class="badge"></span>
+      </summary>
+      <div class="card-body">
+        <label class="field url-field">
+          <span data-i18n="baseUrl"></span>
+          <input type="url" class="baseUrl" spellcheck="false">
+        </label>
+        <label class="field">
+          <span><span data-i18n="apiKey"></span> <a class="getkey" target="_blank" rel="noopener" data-i18n="getKey"></a></span>
+          <div class="input-row">
+            <input type="password" class="apiKey" spellcheck="false" autocomplete="off">
+            <button class="ghost toggle-key" type="button">👁</button>
+          </div>
+        </label>
+        <label class="field">
+          <span data-i18n="model"></span>
+          <div class="input-row">
+            <input class="model" spellcheck="false">
+            <button class="ghost load-models" type="button" data-i18n="loadModels"></button>
+          </div>
+          <small class="hint models-status"></small>
+          <div class="model-list" hidden>
+            <input class="model-filter" type="search" data-i18n-ph="filterModels" spellcheck="false">
+            <select class="model-options" size="8"></select>
+          </div>
+        </label>
+      </div>
+    </details>
+  </template>
+
+  <script type="module" src="panel.js"></script>
+</body>
+</html>
