@@ -1,10 +1,33 @@
-# AI Navigator 🧠
+<p align="center">
+  <img src="shared/icons/icon-128.png" alt="AI Navigator icon: a yellow brain with the letter N on a black background" width="128" height="128">
+</p>
 
-**English** · [Português](#português)
+<h1 align="center">AI Navigator</h1>
 
-A free, open-source browser extension that reads the page you are on and lets you chat about it with an AI. Bring your own API key (BYOK): your key stays in your browser and requests go straight to the provider you choose. There is no server in between.
+<p align="center">
+  <strong>A free browser extension (add-on) that chats with AI about the page you are on.</strong>
+</p>
 
-Available for **Chrome**, **Edge** and **Firefox**.
+<p align="center">
+  <img alt="Google Chrome" src="https://img.shields.io/badge/Google%20Chrome-extension-4285F4?logo=googlechrome&logoColor=white">
+  <img alt="Microsoft Edge" src="https://img.shields.io/badge/Microsoft%20Edge-extension-0078D7?logo=microsoftedge&logoColor=white">
+  <img alt="Mozilla Firefox" src="https://img.shields.io/badge/Mozilla%20Firefox-add--on-FF7139?logo=firefoxbrowser&logoColor=white">
+  <img alt="License MIT" src="https://img.shields.io/badge/license-MIT-yellow">
+</p>
+
+<p align="center">
+  <strong>English</strong> · <a href="#português">Português</a>
+</p>
+
+> **AI Navigator is a browser extension, not a standalone app.** You install it inside your browser, and it adds an icon to the toolbar.
+
+| Browser | Type | Folder |
+| --- | --- | --- |
+| <img src="https://cdn.jsdelivr.net/npm/simple-icons@13/icons/googlechrome.svg" width="16" height="16" alt=""> **Google Chrome** | Extension (Manifest V3, side panel) | `chrome/` |
+| <img src="https://cdn.jsdelivr.net/npm/simple-icons@13/icons/microsoftedge.svg" width="16" height="16" alt=""> **Microsoft Edge** | Extension (Manifest V3, side panel) | `edge/` |
+| <img src="https://cdn.jsdelivr.net/npm/simple-icons@13/icons/firefoxbrowser.svg" width="16" height="16" alt=""> **Mozilla Firefox** | Add-on (Manifest V3, sidebar), Firefox 140+ | `firefox/` |
+
+It reads the page you are on and lets you chat about it with an AI. Bring your own API key (BYOK): your key stays in your browser and requests go straight to the provider you choose. There is no server in between.
 
 ## Features
 
@@ -267,9 +290,19 @@ MIT. Free to use, modify and share.
 
 # Português
 
-Uma extensão de navegador gratuita e open source que lê a página em que você está e deixa você conversar sobre ela com uma IA. Você usa sua própria chave de API (BYOK): a chave fica só no seu navegador e as requisições vão direto para o provedor que você escolher. Não existe servidor no meio.
+<p align="center">
+  <img src="shared/icons/icon-128.png" alt="Ícone do AI Navigator: um cérebro amarelo com a letra N sobre fundo preto" width="96" height="96">
+</p>
 
-Disponível para **Chrome**, **Edge** e **Firefox**.
+> **O AI Navigator é uma extensão de navegador, e não um aplicativo separado.** Você a instala dentro do navegador e ela adiciona um ícone na barra de ferramentas.
+
+| Navegador | Tipo | Pasta |
+| --- | --- | --- |
+| <img src="https://cdn.jsdelivr.net/npm/simple-icons@13/icons/googlechrome.svg" width="16" height="16" alt=""> **Google Chrome** | Extensão (Manifest V3, painel lateral) | `chrome/` |
+| <img src="https://cdn.jsdelivr.net/npm/simple-icons@13/icons/microsoftedge.svg" width="16" height="16" alt=""> **Microsoft Edge** | Extensão (Manifest V3, painel lateral) | `edge/` |
+| <img src="https://cdn.jsdelivr.net/npm/simple-icons@13/icons/firefoxbrowser.svg" width="16" height="16" alt=""> **Mozilla Firefox** | Complemento (Manifest V3, barra lateral), Firefox 140+ | `firefox/` |
+
+Uma extensão de navegador gratuita e open source que lê a página em que você está e deixa você conversar sobre ela com uma IA. Você usa sua própria chave de API (BYOK): a chave fica só no seu navegador e as requisições vão direto para o provedor que você escolher. Não existe servidor no meio.
 
 ## Recursos
 
