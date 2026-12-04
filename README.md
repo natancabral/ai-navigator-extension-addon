@@ -19,6 +19,24 @@
   <strong>English</strong> · <a href="README.pt-BR.md">Português</a>
 </p>
 
+<h2 align="center">Download</h2>
+
+<p align="center">
+  <a href="https://chromewebstore.google.com/detail/ai-navigator/feinjldjpoopjecmefmgdiapfhdcljlj" title="Download AI Navigator for Chrome">
+    <img src="https://cdn.simpleicons.org/googlechrome/4285F4" alt="Download AI Navigator for Chrome" width="96" height="96">
+  </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://addons.mozilla.org/en-US/firefox/addon/ai-navigator/" title="Download AI Navigator for Firefox">
+    <img src="https://cdn.simpleicons.org/firefoxbrowser/FF7139" alt="Download AI Navigator for Firefox" width="96" height="96">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://chromewebstore.google.com/detail/ai-navigator/feinjldjpoopjecmefmgdiapfhdcljlj"><strong>Chrome Web Store</strong></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://addons.mozilla.org/en-US/firefox/addon/ai-navigator/"><strong>Firefox Add-ons</strong></a>
+</p>
+
 > **AI Navigator is a browser extension, not a standalone app.** You install it inside your browser, and it adds an icon to the toolbar.
 
 | Browser | Type | Folder |
